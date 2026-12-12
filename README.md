@@ -18,8 +18,8 @@ Rápida, fluida, con Automix inteligente, letras palabra por palabra, modo ambie
 &nbsp;&nbsp;
 [![Descargar Portable](https://img.shields.io/badge/%F0%9F%93%A6_Versi%C3%B3n_Portable_(.zip)-2D333B?style=for-the-badge)](https://github.com/vbr-builds/vbr-dist-7k9x/releases/latest/download/Vibra-0.14.0-win-x64.zip)
 
-**📱 Android 8.0 o superior · versión 0.19.0**  
-[![Descargar APK](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Descargar_APK_(Android)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/vbr-builds/vbr-dist-7k9x/releases/download/android-v0.19.0/Vibra-0.19.0.apk)
+**📱 Android 8.0 o superior · versión 0.19.1**  
+[![Descargar APK](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F_Descargar_APK_(Android)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/vbr-builds/vbr-dist-7k9x/releases/download/android-v0.19.1/Vibra-0.19.1.apk)
 
 </div>
 
@@ -109,7 +109,7 @@ Rápida, fluida, con Automix inteligente, letras palabra por palabra, modo ambie
 > Al ser un proyecto independiente sin certificado comercial de pago, Windows puede mostrar este aviso la primera vez. Solo haz clic en **«Más información»** y luego en **«Ejecutar de todas formas»** (o haz clic derecho en el instalador → *Propiedades* → marca *Desbloquear* antes de abrirlo).
 
 ### 📱 Android 8.0 o superior
-1. Descarga [**`Vibra-0.19.0.apk`**](https://github.com/vbr-builds/vbr-dist-7k9x/releases/download/android-v0.19.0/Vibra-0.19.0.apk) desde tu teléfono y ábrelo.
+1. Descarga [**`Vibra-0.19.1.apk`**](https://github.com/vbr-builds/vbr-dist-7k9x/releases/download/android-v0.19.1/Vibra-0.19.1.apk) desde tu teléfono y ábrelo.
 2. Si Android te lo pide, permite **instalar apps de orígenes desconocidos** para el navegador o el gestor de archivos que usaste (se pide una sola vez).
 3. **Actualizaciones dentro de la app:** en **Ajustes → Acerca de** Vibra busca y descarga la versión nueva, verifica su firma y te pide confirmar la instalación. Android te pedirá el permiso para instalar la primera vez que actualices.
 
